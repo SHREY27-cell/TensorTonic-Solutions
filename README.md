@@ -29,6 +29,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Tensor Shape Manipulation](https://www.tensortonic.com/problems/pytorch-tensor-reshape?utm_source=github&utm_medium=community&utm_campaign=solutions) | Reshape tensors using three common PyTorch operations: flatten to collapse into 1D, squeeze to remove size-1 dimensions. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Causal Self-Attention with a Mask](https://www.tensortonic.com/projects/tiny-gpt/gpt-causal-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Scaled Dot-Product Attention](https://www.tensortonic.com/research/transformer/transformers-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement scaled dot-product attention in PyTorch using query-key scores, softmax weights, and value aggregation. |
 | [Positional Encoding](https://www.tensortonic.com/research/transformer/transformers-positional-encoding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement sinusoidal Transformer positional encodings in PyTorch with alternating sine and cosine dimensions. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/shreyassmallappa?utm_source=github&utm_medium=community&utm_campaign=solutions)
